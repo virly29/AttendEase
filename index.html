@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -46,18 +45,18 @@
 
 <h2>Absensi Harian Siswa</h2>
 <p class="subtitle">Catat kehadiran siswa setiap hari.</p>
-
 <form id="attendanceForm">
-<div class="form-grid">
 
 <div>
-<label>Nama Siswa</label>
-<input id="studentName" required placeholder="Nama lengkap siswa">
+  <label>Nama Siswa</label>
+  <select id="studentName" required>
+    <option value="">-- Pilih Nama Siswa --</option>
+  </select>
 </div>
 
 <div>
-<label>Kelas</label>
-<input id="studentClass" required placeholder="Contoh: XI TKJ 2">
+  <label>Kelas</label>
+  <input id="studentClass" value="XI TKJ 2" readonly>
 </div>
 
 <div>
@@ -81,7 +80,7 @@
 </div>
 
 </div>
-<button class="btn primary">+ Simpan Absensi</button>
+<button type="submit" class="btn primary">+ Simpan Absensi</button>
 </form>
 
 <hr>
